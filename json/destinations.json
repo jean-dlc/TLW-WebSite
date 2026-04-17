@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Amsterdam",
+        "name_api": "Amsterdam,nl",
+        "image": "../images/Image Amsterdam.jpg",
+        "price": 100,
+        "petsAllowed": true,
+        "breakfastIncluded": true,
+        "childAllowed": true
+    },
+    {
+        "id": 2,
+        "name": "Singapour",
+        "name_api": "Singapore,sg",
+        "image": "../images/image singapour.jpg",
+        "price": 140,
+        "petsAllowed": false,
+        "breakfastIncluded": true,
+        "childAllowed": false
+    },
+    {
+        "id": 3,
+        "name": "Hong Kong",
+        "name_api": "Hong Kong,hk",
+        "image": "../images/Image Hong Kong.jpg",
+        "price": 110,
+        "petsAllowed": true,
+        "breakfastIncluded": false,
+        "childAllowed": true
+    },
+    {
+        "id": 4,
+        "name": "Rome",
+        "name_api": "Rome,it",
+        "image": "../images/Image Rome.jpg",
+        "price": 90,
+        "petsAllowed": false,
+        "breakfastIncluded": true,
+        "childAllowed": true
+    },
+    {
+        "id": 5,
+        "name": "Tbilissi",
+        "name_api": "Tbilisi,ge",
+        "image": "../images/Image Tbilissi.jpg",
+        "price": 60,
+        "petsAllowed": true,
+        "breakfastIncluded": false,
+        "childAllowed": true
+    },
+    {
+        "id": 6,
+        "name": "Londres",
+        "name_api": "London,gb",
+        "image": "../images/Image.Londres.jpg",
+        "price": 125,
+        "petsAllowed": false,
+        "breakfastIncluded": true,
+        "childAllowed": false
+    },
+    {
+        "id": 7,
+        "name": "New York",
+        "name_api": "New York,us",
+        "image": "../images/Images NY.jpg",
+        "price": 160,
+        "petsAllowed": true,
+        "breakfastIncluded": true,
+        "childAllowed": true
+    },
+    {
+        "id": 8,
+        "name": "Tokyo",
+        "name_api": "Tokyo,jp",
+        "image": "../images/Image Tokyo.jpg",
+        "price": 150,
+        "petsAllowed": false,
+        "breakfastIncluded": false,
+        "childAllowed": false
+    }
+]

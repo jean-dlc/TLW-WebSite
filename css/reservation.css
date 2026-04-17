@@ -1,0 +1,159 @@
+/* 
+Objectif: style de la page contact
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024
+*/
+
+
+#nom-sejour {
+    font-family: "Times New Roman", Times, serif;
+    color: rgb(0, 0, 0);
+    background-image: url('../images/bandeau.png');
+    background-size: 500px;       /* L'image couvre toute la zone du titre */
+    background-position: center 13px;  /* Centrer l'image */
+    background-repeat: no-repeat; /* L'image ne se répète pas */
+    padding: 35px 0px;
+    text-align: center;
+    font-size: 37px;
+    font-weight: bold;
+    margin: 20px auto;
+    width: 100%;
+   
+    
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Assure que les éléments sont alignés à gauche */
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    text-align: left;
+    color: white;
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+
+
+
+
+
+#informations {
+    width: 80%;           /* Largeur de la section */
+    max-width: 800px;    /* Largeur maximale */
+    margin: 0 auto;    
+    padding: 20px;
+    background-color: rgb(69, 43, 22,0.8);
+    border-radius: 10px;
+}
+
+
+p{
+    color: white;
+}
+
+/* Conteneur pour les boutons */
+#form {
+    display: flex;
+    flex-direction: column; /* Les boutons seront alignés en colonne */
+    text-align: left;
+    
+}
+
+/* Style des boutons */
+input[type="submit"],
+input[type="reset"],
+button[type="button"] {
+    background-color: #f7f3ec;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    width: 100%; /* Les boutons prennent toute la largeur disponible */
+    margin-bottom: 10px; /* Ajoute un écart entre les boutons */
+}
+
+
+
+/* Effet au survol (hover) */
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button[type="button"]:hover {
+    background-color: #ffe8c5; /* Nouvelle couleur de fond au survol */
+    transform: scale(1.009); /* Agrandir légèrement le bouton */
+}
+
+ 
+h2{
+    color: white;
+}
+
+/* Container pour l'image de la destination et le cadre */
+.image-container {
+    left: -300px;
+    position: relative;
+    width: 100%;
+}
+
+/* Image de la destination, inclinée */
+.destination-img {
+    filter: grayscale(100%); /* Appliquer l'effet noir et blanc */
+    position: absolute; /* Positionnement absolu */
+    top: 22px; /* Ajuster la position verticale */
+    left: 19px; /* Aligner à gauche */
+    transform: rotate(-10deg); /* Rotation de l'image */
+    transform-origin: center; /* Centre la rotation autour du centre de l'image */
+    width: 54%; /* Largeur de l'image de la destination, ajustable selon vos besoins */
+    height: auto;
+    z-index: 2; /* L'image doit être au-dessus du cadre */
+    transition: transform 0.3s ease-in-out; /* Effet de transition lors de la rotation */
+}
+
+/* Cadre, placé sur l'image */
+.cadre-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotate(-10deg); /* Inclinaison du cadre */
+    width: 60%;
+    height: auto;
+    z-index: 3; /* Le cadre doit être derrière l'image de la destination */
+}
+
+/* Autres éléments (formulaire, etc.) */
+#sejour-details, #informations {
+    position: relative; /* Assurez-vous que les autres éléments restent dans le flux normal */
+    z-index: 0; /* Reste au-dessus de l'image */
+    left: 10px;
+}

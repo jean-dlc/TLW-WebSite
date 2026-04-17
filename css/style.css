@@ -1,0 +1,228 @@
+/* 
+Objectif: style de la page main
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024
+*/
+
+
+* {
+    box-sizing: border-box; /* Inclut la bordure et le padding dans la largeur totale */
+}
+
+
+
+/* Boutons */
+button {
+    background-color: #000000;
+    color: white;
+    border:white;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #63451f;
+}
+
+/* Images */
+.Images{
+    min-height: 300px; /* Ajustez cette valeur selon vos besoins */
+    margin: auto;
+    border-radius: 12px;
+    padding:15px;
+}
+
+.Images img {
+    width: 100%; /* L'image occupe toute la largeur du conteneur */
+    height: 100%; /* L'image occupe toute la hauteur du conteneur */
+    object-fit: cover; /* Garantit que l'image conserve ses proportions */
+    transition: transform 0.3s ease-in-out; /* Transition progressive */
+    border-radius: 12px; /* Applique les coins arrondis à l'image */
+}
+
+.Images a:hover {
+    transform: scale(1.1); /* Zoom du conteneur au survol */
+    z-index: 2; /* S'assurer que l'image zoomée soit au-dessus des autres éléments */
+}
+
+/* Section */
+section {
+    width: 80%;           /* Largeur de la section */
+    max-width: 800px;    /* Largeur maximale */
+    margin: 0 auto;    
+    padding: 20px;
+    background-color: rgb(69, 43, 22,0.8);
+    border-radius: 10px;
+}
+
+.section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: black;
+    opacity: 0.5;  /* Opacité du fond */
+    z-index: -1;  /* Place le pseudo-élément derrière le contenu de la section */
+}
+
+figcaption{
+    padding: 8px;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 22px;
+    font-style:oblique;
+    color: beige;
+}
+
+
+/* Container pour les filtres et la barre de recherche */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    position: relative;
+    width: 100%;
+}
+
+/* Centrer la barre de recherche */
+.search-input {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.search-container {
+    display: flex;
+}
+
+/* Style de l'input de recherche */
+#searchInput {
+    width: 300px; /* Ajustez la largeur selon vos besoins */
+    padding: 10px ;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Style de la barre de prix */
+.price-filter {
+    width: 80%; /* Définir la largeur de la barre de prix */
+    margin: 20px auto; /* Centrer la barre */
+    text-align: center;
+}
+
+#priceRange {
+    width: 300px ;/* Occupe toute la largeur du conteneur */
+    border-radius: 5px; /* Coins arrondis */
+    margin-left: 38%;
+}
+
+
+
+
+
+#priceValue {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #000000;
+  
+   
+}
+
+/* Style des cases à cocher */
+.checkbox-filters {
+    color: rgb(255, 249, 244);
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(69, 43, 22,0.8);
+    display: flex;
+    justify-content: space-between;
+    width: 50%; /* Conteneur centré avec 80% de largeur */
+    margin-top: 20px;
+    margin-left: 320px;
+    border-top-left-radius:10px ;
+    border-top-right-radius: 10px;
+    
+}
+
+/* Conteneur de chaque image */
+.Images a {
+    font-family: 'Times New Roman', Times, serif;
+    position: relative; /* Nécessaire pour positionner la superposition */
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 12px;
+    width: 300px;
+    height: 200px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Bandeau de superposition avec effet de fondu (prix) */
+.Images a .price-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px; /* Hauteur ajustable pour le bandeau */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)); /* Dégradé */
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    align-items: center; /* Centrer verticalement le texte */
+    justify-content: center; /* Centrer horizontalement le texte */
+    padding: 10px;
+    opacity: 0; /* Caché par défaut */
+    transition: opacity 0.3s ease-in-out; /* Transition douce */
+}
+
+/* Affichage du bandeau de prix au survol */
+.Images a:hover .price-overlay {
+    opacity: 1; /* Affiche le bandeau au survol */
+}
+
+/* Positionner la température dans l'angle droit de l'image */
+.destination-item {
+    position: relative;
+    display: inline-block;
+}
+
+/* Overlay pour la température */
+.temperature-overlay {
+    position: absolute;
+    top: 10px; /* Positionner la température dans l'angle supérieur droit */
+    right: 10px; /* Décalage depuis le bord droit */
+    color: white;
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    display: none; /* Masqué par défaut */
+    z-index: 10;
+}
+
+/* Afficher la température lors du survol */
+.destination-item:hover .temperature-overlay {
+    display: block; /* Afficher la température au survol */
+}
+
+/* Affichage du bandeau de prix et de la température au survol */
+.destination-item:hover .price-overlay,
+.destination-item:hover .temperature-overlay {
+    display: block; /* Afficher lors du survol */
+}
+
+/* Résultats de recherche */
+.no-results {
+    padding: 100px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    font-style: oblique;
+    color: beige;
+}

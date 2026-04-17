@@ -1,0 +1,79 @@
+/* 
+Objectif: style de la page panier
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024
+*/
+
+
+/* Style pour le conteneur du panier */
+#reservationDetails {
+    width: 80%; /* Largeur ajustable */
+    margin: 20px auto; /* Centré */
+    padding: 20px;
+    background-color: rgba(69, 43, 22, 0.8); /* Fond similaire au reste de la page */
+    border-radius: 10px; /* Coins arrondis */
+    font-family: 'Times New Roman', Times, serif;
+    color: beige; /* Texte clair sur fond sombre */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Légère ombre */
+}
+
+/* Style pour chaque détail de réservation */
+#reservationDetails .reservation-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid beige; /* Ligne de séparation */
+}
+
+#reservationDetails .reservation-item:last-child {
+    border-bottom: none; /* Pas de bordure pour le dernier élément */
+}
+
+/* Style pour les informations dans chaque ligne */
+#reservationDetails .reservation-item span {
+    font-size: 16px;
+    color: white; /* Texte blanc */
+}
+
+/* Style du total */
+#total {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: right;
+    color: white; /* Texte blanc */
+    margin-top: 20px;
+}
+
+/* Bouton "Payer" */
+#action-reservation{
+    button[type="button"]{background-color: #000000;
+        color: white;
+        border: 1px solid beige;
+        padding: 12px 24px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        border-radius: 10px;
+        margin: 20px auto;
+        display: block; /* Centré */
+        transition: background-color 0.3s ease, transform 0.2s ease;}
+    }
+
+    button[type="button"]:hover {
+        background-color: #63451f; /* Couleur au survol */
+        transform: scale(1.05); /* Léger zoom au survol */
+    }
+
+
+button[type="button"]:hover {
+    background-color: #63451f; /* Couleur au survol */
+    transform: scale(1.05); /* Léger zoom au survol */
+}
+
+#Name{
+    font-size: 21px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-weight: bold;
+}

@@ -1,0 +1,60 @@
+<!--Objectif: structure de la page contact
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/style_commun.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/fonctions_communes.js"></script>
+</head>
+<body>
+
+
+    <header>
+        <div id="header"></div>    
+        
+    </header>
+
+    <div class="container">
+        <!-- Section d'informations de contact -->
+        <section class="contact-info">
+            <h2>Informations de Contact</h2>
+            <p><strong>Téléphone :</strong> +33 1 23 45 67 85</p>
+            <p><strong>Email :</strong> contact.magelland@gmail.com</p>
+            <p><strong>Adresse :</strong> 3 Rue Victor Grignard, 69100 Villeurbanne, France</p>
+        </section>
+
+        <!-- Formulaire de contact -->
+        <section class="contact-form">
+            <h2>Envoyez-nous un message</h2>
+            <form action="mailto:contact.magelland@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Votre nom :</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Votre email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="subject">Objet :</label>
+                <input type="text" id="subject" name="subject" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <button type="submit">Envoyer le message</button>
+            </form>
+        </section>
+    </div>
+
+    
+
+    <div id="footer"></div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!--Objectif: structure de la page main
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style_commun.css">
+
+    <title>Magelland Accueil</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/fonctions_communes.js"></script>
+</head>
+<body>
+    <div id="header"></div>
+    <div class="filter-container">
+        <div class="search-container">
+            <div class="search-input">
+                <input type="text" id="searchInput" placeholder="Rechercher une destination...">
+            </div>
+        </div>
+    </div>
+    
+    <!-- Barre de filtre avec curseur pour le prix et cases à cocher -->
+    <div class="price-filter-container">
+        <input type="range" id="priceRange">
+        <span id="priceValue">€</span>
+    </div>
+
+    <div class="checkbox-filters">
+        <label><input type="checkbox" id="childAllowed"> Enfant accepté</label>
+        <label><input type="checkbox" id="petsAllowed"> Chien accepté</label>
+        <label><input type="checkbox" id="breakfastIncluded"> Petit déjeuner inclus</label>
+    </div>
+
+    <!-- Conteneur pour afficher les destinations -->
+    <section class="Images"></section>
+
+    <div id="footer"></div>
+</body>
+</html>

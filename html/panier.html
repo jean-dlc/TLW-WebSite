@@ -1,0 +1,49 @@
+
+<!--Objectif: structure de la page panier
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="../css/style_commun.css">
+    <link rel="stylesheet" href="../css/panier.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/fonctions_communes.js"></script>
+    <script src="../js/page reservation.js"></script>
+    <script src="../js/panier.js"></script>
+</head>
+<body>
+    
+
+    <header>
+        <div id="header"></div>
+    </header>
+    
+    <section id="Name">
+        <h1>Votre Panier</h1>
+    </section>
+      
+      <main>
+        <div id="reservationDetails">
+            <!-- Les détails de la réservation seront affichés ici -->
+        </div>
+        <div id="action-reservation">
+            <button type="button" onclick="hideReservationDetails()">Supprimer la réservation</button>
+            <button type="button" onclick="alert('Payer!')">Payer</button>
+        </div>
+        <p id="total"></p>
+    </main>
+
+    <div id="footer"></div>
+
+
+</body>
+</html>
+
+
+
+

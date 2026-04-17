@@ -1,0 +1,94 @@
+<!--Objectif: structure de la page reservation
+user: Jean de la chapelle, mathis voterro
+date:20/12/2024-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <script src="../js/page reservation.js" defer></script>
+
+    
+    <link rel="stylesheet" href="../css/reservation.css">
+    <link rel="stylesheet" href="../css/style_commun.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="../js/fonctions_communes.js"></script>
+    <script src="../js/page reservation.js"></script>
+</head>
+<body>
+    
+    <header id="header"></header>
+
+    <section id="sejour-details">
+        <div id="nom-sejour"></div>
+        <div id="city-background"></div>
+    </section>
+    
+    
+    <main>
+       <section id="destination">
+            <div class="image-container">
+                <!-- Image de la destination -->
+                <img src="chemin/vers/destination.jpg" alt="Destination" class="destination-img">
+                <!-- Image du cadre -->
+                <img src="../images/cadre.png" alt="Cadre" class="cadre-img">
+            </div>
+      </section>
+        
+      <section id="informations">
+            <form id="form" method="POST">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="Nombre d'adultes">Nombre d'adultes :</label>
+                <input type="number" id="Nombre d'adultes" name="Nombre d'adultes" min="1" max="100" value="" required>
+                
+                <label id="labelEnfants" for="Nombre d'enfants (-12 ans)">Nombre d'enfants (-12 ans) :</label>
+                <input type="number" id="Nombre d'enfants (-12 ans)" name="Nombre d'enfants (-12 ans)" min="0" max="100" value="0" required>
+
+                
+       
+            <label id="labelPetitDejeuner">
+                Petit déjeuner ?
+                <input type="checkbox" id="pdj" name="Petit déjeuner ?" value="oui">
+            </label><br>
+
+                
+            
+
+                <label for="dateDepart">Date de départ :</label>
+                <input type="date" id="dateDepart" name="dateDepart" required>
+
+                <label for="dateRetour">Date de retour :</label>
+                <input type="date" id="dateRetour" name="dateRetour" required>
+
+                <h2>Prix Total : <span id="prixTotal">0</span> €</h2>
+            
+                <input type="reset" value="Remise à Zéro">
+                <button type="button" id="continuer">Réserver et continuer mes achats</button> 
+                <button type="button" id="payer">Réserver et payer</button> 
+                
+            </form> 
+
+
+            
+        </section>
+    </main>
+    
+
+    <div id="footer"></div>
+    
+</body>
+</html>
+            
+
+
+
